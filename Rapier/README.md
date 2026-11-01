@@ -1,0 +1,16 @@
+# Death Pool Rapier Ruleset
+
+*Adapted for rapier from the Death Pool Longsword Ruleset, itself derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). The hand-based scoring layer of the longsword ruleset does not apply to a one-handed weapon; the two-tier value split is carried by thrust vs. cut instead.*
+
+## Design Goals
+
+- Reward the point with the Rapier: thrusts are worth double cuts, cuts to the body do not score, and doubles resolve on observable differences.
+- Resolve doubles with a layered, objective priority stack (Target > Action > Tactic) so that every call cites something observable: hit the primary targets (sword arm, head, torso) first, and with the point before the edge.
+- Keep the afterblow meaningful but strictly bounded: it must begin *after* the initial hit lands, and it deducts rather than cancels.
+- Have competitively meaningful fencing throughout. Pools are seeded linearly by HEMA Ratings so the strongest fencers meet in pools, and each pool fills its own block of bracket seeds and a double elimination bracket with no cuts.
+
+## Documents
+
+- [Tournament Structure](Tournament_Structure.md) - fencing area, match format, court staff, RMDP pools and bracket, conflict of interest.
+- [Gear Requirements](Gear_Requirements.md) - protective gear, weapon specifications, tip regulations.
+- [Tournament Rules](Tournament_Rules.md) - scoring, priority, afterblows, penalties, fencers' rights, director style guide.

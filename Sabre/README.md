@@ -1,0 +1,16 @@
+# Death Pool Sabre Ruleset
+
+*Adapted for sabre from the Death Pool Longsword Ruleset, itself derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). The hand-based scoring layer of the longsword ruleset does not apply to a one-handed weapon and has been removed.*
+
+## Design Goals
+
+- A fast, simple scoring game for the Sabre: every valid touch is worth 2 points, and a deductive afterblow claws one back.
+- Resolve doubles with a layered, objective priority stack (Target > Tactic > Action) so that every call cites something observable.
+- Keep the afterblow meaningful but strictly bounded: it must begin *after* the initial hit lands, and it deducts rather than cancels.
+- Have competitively meaningful fencing throughout. Pools are seeded linearly by HEMA Ratings so the strongest fencers meet in pools, and each pool fills its own block of bracket seeds and a double elimination bracket with no cuts.
+
+## Documents
+
+- [Tournament Structure](Tournament_Structure.md) - fencing area, match format, court staff, RMDP pools and bracket, conflict of interest.
+- [Gear Requirements](Gear_Requirements.md) - protective gear, weapon specifications, tip regulations.
+- [Tournament Rules](Tournament_Rules.md) - scoring, priority, afterblows, penalties, fencers' rights, director style guide.

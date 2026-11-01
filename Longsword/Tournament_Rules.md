@@ -1,13 +1,6 @@
-# Death Pool Longsword Ruleset
+# Death Pool Longsword Ruleset: Tournament Rules
 
-*Derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). Scoring, priority, afterblow, and tournament structure have been rewritten; hit quality, penalties, gear, and court logistics are carried over with minimal changes.*
-
-## Design Goals
-
-- Reward committed, two-handed fencing with the Longsword: two-handed actions are worth double a one-handed thrust, and one-handed cuts do not score at all.
-- Resolve doubles with a layered, objective priority stack (Hand > Target > Tactic > Action) so that every call cites something observable.
-- Keep the afterblow meaningful but strictly bounded: it must begin *after* the initial hit lands, and it deducts rather than cancels.
-- Have competitively meaningful fencing throughout. Pools are seeded linearly by HEMA Ratings so the strongest fencers meet in pools, and each pool fills its own block of bracket seeds and a double elimination bracket with no cuts.
+*Part of the [Death Pool Longsword Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Gear Requirements](Gear_Requirements.md).*
 
 ---
 
@@ -50,7 +43,7 @@ Each exchange resolves to one of the following:
 | Hit followed by a valid afterblow | Initial hit scores its value **minus 1** (minimum 0). Afterblow scores nothing on its own. |
 | Hit followed by an afterblow that is too late (per Section 1.3) | Initial hit scores its full value. |
 
-Matches are **first to 10 points in pools** and **first to 14 points in eliminations**.
+Matches are **first to 10 points in pools** and **first to 14 points in eliminations**. See [Tournament Structure §1.2](Tournament_Structure.md#12-matches) for time limits and tiebreakers.
 
 ## 1.3: Double Hits vs. Afterblows
 
@@ -251,124 +244,7 @@ Fencers and their coaches have the following rights during matches:
 - The right to ask the director why they called an afterblow "too late." The director must cite one of the criteria in Section 1.3; if they cannot, the ruling will be overturned.
 - The right to ask the director why they called a hit "no quality." The director must cite one of the criteria in Section 1.4; if they cannot, the ruling will be overturned.
 - The right to ask the director which priority layer decided a double. The director must name the layer and the observed difference.
-- The right to request a change in judging staff before the match starts due to perceived conflict of interest (may be denied depending on staffing).
-
----
-
-# Section 3: Gear Requirements
-
-## 3.1: Protective Gear
-
-- Fencing mask - no dents in mesh, no tears in lining
-- Back of head protection
-- Purpose built puncture resistant HEMA jacket (minimum 350 Newton)
-- Hard elbow guards
-- Hard knee guards
-- Hard shin guards
-- Hard forearm guards
-- Hard neck protector
-- Purpose-built longsword fencing gloves (no lacrosse gloves or Red Dragons; Thokk only allowed with longsword peripheral attached)
-- Groin protector (if necessary, will not be checked)
-- Chest protector (if necessary, will not be checked)
-
-No exposed skin is allowed.
-
-## 3.2: Fencing Foil (Feder)
-
-- Must be a purpose built longsword fencing foil (a "feder")
-- Blunt longswords that resemble sharps in all aspects except for a sharp edge are not allowed
-- Home-made feders are not allowed
-- Feders with spikes (e.g. VB Marozzo, Regenyei Tulip schilt) are not allowed
-- Feders with rolled or non-spatulated tips must have the tip thoroughly covered in leather, tape, or a bullet casing; spatulated tips require no covering (see Appendix E)
-- Rubber tips are not allowed
-- Feder must be as straight as possible, with no active rust
-- Feder must have a crossguard
-- Side rings and complex hilts are not allowed.
-  - This includes any type of "circular" guard.
-
-Prohibited brands: Black Horse Blades, Hanwei, Kingston Arms
-
-Measurement requirements:
-
-- Sword Length: 112 - 136 cm (~44" - ~53.5")
-- Sword mass: 1.3 - 1.8 kg (~2.9 - ~3.9 lbs)
-- Buckling strength (flex): less than 17 kg (Sword STEM method: https://swordstem.com/2022/10/17/sword-flex/)
-- Curve: tip displacement from center no more than 4 inches from the base of the blade
-
-Tournament staff reserve the right to reject any feder deemed unsafe for any reason.
-
----
-
-# Section 4: Logistics
-
-## 4.1: Fencing Area
-
-- Courts shall be rectangular, approximately 8 meters long and 4 meters wide.
-- Starting lines shall be placed 2 meters from the marked center of the court (4 meters apart).
-
-## 4.2: Matches
-
-- Matches are first to 10 points in pools, first to 14 in eliminations.
-- Time limit is 2 minutes for pool matches and 3 minutes for elimination matches, paused during stoppages.
-- If time runs out during an exchange, the fencers shall be allowed to finish the exchange with no stoppage.
-- If the match is tied at the end of regulation time, fencers will fence an unlimited-time tiebreaker in which the first fencer to score any points wins. (A hit reduced to 0 by an afterblow does not end the tiebreaker.)
-
-## 4.3: Court Staff
-
-- Director (1)
-  - Officiates the match
-  - Looks for hits
-  - Determines priority, afterblow validity, and scoring
-- Judge (1)
-  - Stands on the opposite side of the fencers from the director and looks for hits the director might miss
-  - May help determine priority and afterblow timing
-  - Operates tournament software
-
-## 4.4: Tournament Structure: Ratings Maxing Death Pools (RMDP)
-
-The tournament consists of one pool round followed by a double elimination bracket. Pools are seeded so that the strongest fencers are grouped together ("death pools"), and each pool then fills its own block of bracket seeds.
-
-***Initial seeding***
-
-- All fencers are ranked 1 through N by HEMA Ratings. Unrated fencers are placed at the bottom of the ranking (order among unrated fencers is at the organizer's discretion).
-
-***Pool assignment (linear seeding)***
-
-- Pools are of 6 or 7 fencers, chosen so that pool sizes are as even as possible. Aim for pools of 7; use pools of 6 only as needed to balance.
-- Pools are filled **linearly**, not serpentine: Pool 1 receives seeds 1 through 7, Pool 2 receives seeds 8 through 14, Pool 3 receives seeds 15 through 21, and so on.
-- Every fencer fences every other fencer in their pool once.
-
-***Pool ranking***
-
-Within each pool, fencers are ranked by:
-
-1. Number of wins
-2. Least Penalties weighted, red = 2, yellow equal 1.
-3. Indicator score (points for minus points against)
-4. Initial tournament seed
-
-***Bracket seeding***
-
-- Each pool owns a contiguous block of bracket seed positions equal to its size, in pool order. Pool 1 owns bracket seeds 1 through 7, Pool 2 owns seeds 8 through 14, and so on.
-- Within that block, seeds are assigned by pool ranking: the winner of Pool 1 is bracket seed 1, the runner-up of Pool 1 is bracket seed 2, ..., the 7th place finisher in Pool 1 is bracket seed 7; the winner of Pool 2 is bracket seed 8, and so on.
-- A fencer can never leave their pool's seed block regardless of pool results. Pool results only reorder fencers *within* their block.
-- All fencers advance to the bracket. There are no cuts after pools.
-
-***Bracket***
-
-- Standard double elimination bracket seeded as above.
-- Elimination matches are first to 14 points.
-- Pools and brackets will be organized using tournament software.
-
-***Example (21 fencers)***
-
-| Pool | HEMA Rating seeds | Bracket seeds owned |
-| :---- | :---- | :---- |
-| Pool 1 | 1-7 | 1-7 |
-| Pool 2 | 8-14 | 8-14 |
-| Pool 3 | 15-21 | 15-21 |
-
-If seed 5 wins Pool 1, they become bracket seed 1. If seed 1 finishes last in Pool 1, they become bracket seed 7, still ahead of everyone from Pool 2.
+- The right to request a change in judging staff before the match starts due to perceived [conflict of interest](Tournament_Structure.md#appendix-a-conflict-of-interest) (may be denied depending on staffing).
 
 ---
 
@@ -398,7 +274,7 @@ If seed 5 wins Pool 1, they become bracket seed 1. If seed 1 finishes last in Po
 - **From the bind/grapple** - In the event that an exchange involves a prolonged bind or broken grapple, the first offensive action following the bind or broken grapple shall be considered the attack.
 - **Beating the blade** - An attack upon the blade prevents the action from being reset by a chambering action. For an action to be considered an attack to the blade, it must have otherwise not hit the opponent if the blade was not there. Where it is difficult to tell if an action was a blade beat or a parry, the judges shall rule the action a parry. A failed, disengaged, or missed beat always ends the attack, and the following action will be considered a renewal.
 - **Point in line** - Extending the point straight forward does not grant priority in this ruleset. A fencer with a fully extended point is subject to the same conventions as a fencer in any other position.
-- **Slicing** - A slice above the arms is a scoring action in its own right (2 points, see Section 1.4). A slice below the arms is not a scoring action, but a valid hit after it will be considered the attack, and therefore gain priority.
+- **Slicing** - A slice above the arms is a scoring action in its own right (2 points, see Section 1.4). A slice below the arms is not a scoring action, but a valid hit after it will be considered the attack instead of a renewal, and therefore gains tactical priority.
 
 ***Counterattack** - offensive action into opponent's offensive action*
 
@@ -501,36 +377,3 @@ We are playing a game in which there is no option of retreat; at some point some
 
 **If attack beats counterattack, doesn't that remove counterattacks?**
 No. Counterattacks are still viable, both with and without opposition. You just need to not get hit while you do them. Counterattacks to a higher target tier also *beat* attacks to a lower tier, because Target is evaluated before Tactic.
-
-**Why RMDP pools?**
-One of our goals is to provide the highest number of competitive matches possible, and by doing RMDP, we ensure that fencers are grouped roughly accoring to their skill in the pools. This is in contrast to the standard Snake Seeded pool structure that puts a diverse spread of the overall skill level of a tournament in each pool.
-
----
-
-# Appendix E: Feder Tip Definitions and Regulations
-
-| Tip Type | Definition | Tip Requirement |
-| :---- | :---- | :---- |
-| **Spatulated** | Width of blade is widened AND distal thickness is thickened at tip. | None |
-| **Thickened** | Distal thickness is thickened at tip, but blade is not widened. | Leather, bullet casing, or heat shrink plastic cap. Leather or bullet casing must widen the impact area at the tip. |
-| **Rolled** | Tip is blunted by curving the tip over itself to create a loop. | Leather, tape, bullet casing, or heat shrink plastic cap. All edges of the rolled portion must be covered. |
-| **Unmodified / Rounded** | Tip has the same width and distal thickness as the blade leading up to it. | Bullet casing or heat shrink plastic cap. |
-
-- When using leather, only leather must be exposed at the point where the tip makes contact with the opponent.
-- When using a bullet casing, only metal must be exposed at the point where the tip makes contact with the opponent.
-
----
-
-# Appendix F: Conflict of Interest
-
-We strive to make the tournament as fair as possible. Conflict of interest occurs when a situation arises in which there is potential for bias.
-
-***Mitigated conflicts of interest***
-
-- A coach/instructor will not direct or judge athletes/students from their club, and vice versa.
-- Judges of final matches (winners' final, losers' final, grand final) will not be from any club that the participants are from.
-- The tournament organizer will not participate in the tournament.
-
-***Participant recourse***
-
-If a fencer perceives a conflict of interest in their match, they may request a staff change. Tournament staff will attempt to comply, but it may not be guaranteed depending on staff limitations.
