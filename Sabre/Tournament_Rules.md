@@ -13,7 +13,7 @@ Every valid hit is assigned a point value based on how it was delivered.
 | Action | Points |
 | :---- | :---- |
 | Cut | 2 |
-| Thrust | 2 |
+| Thrust | 1 |
 
 - The sabre is a one-handed weapon; there is no hand-based distinction in this ruleset. Use of the off hand is governed by Section 1.7.
 
@@ -97,7 +97,7 @@ Priority is layered. Compare the two actions one layer at a time, starting from 
 
 | Layer | Order of priority (highest first) |
 | :---- | :---- |
-| **1. Target** | Above the arms > Below the arms > Legs (see Section 1.6) |
+| **1. Target** | Head, torso, sword arm > Off arm > Legs (see Section 1.6) |
 | **2. Tactic** | Attack > Counterattack > Riposte > Renewal (see Appendix A) |
 | **3. Action** | Thrust > Cut |
 
@@ -111,18 +111,17 @@ If the two actions are identical at every layer, the double is simultaneous and 
 
 ***Target tiers (used at the Target layer of priority):***
 
-Target tiers are **positional, not anatomical**. The question is whether the hitting blade reached its target by going **over** the opponent's arms or **under** them, judged by where the opponent's arms actually are *at the moment the hit lands*.
+Target tiers are **anatomical**. The tier is decided only by where the hit lands on the opponent; blade path and the opponent's arm position are not considered.
 
-| Tier | Name | Definition |
+| Tier | Targets | Definition |
 | :---- | :---- | :---- |
-| 1 | **Above the arms** | The blade reaches the target by passing over the opponent's arms, or lands on the **top** of their forearms, hands, or arms. |
-| 2 | **Below the arms** | The blade reaches the target by passing under the opponent's arms, or lands on the **underside** of their forearms, hands, or arms. |
+| 1 | **Head, torso, sword arm** | The head and neck; the torso (chest, abdomen, sides, and back, from the base of the neck down to the hips, not including the arms); the sword arm from the shoulder to the hand, including the sword hand. |
+| 2 | **Off arm** | The arm not holding the sword, from the shoulder to the hand, including the off hand. |
 | 3 | **Legs** | A hit that lands below the hip and above the ankle. |
 
-- The dividing line is the opponent's arms and hands as they are at the moment of the hit, not where they would be in a neutral stance. If the opponent has their hands high, a hit to their torso will usually have gone under their arms; if their hands are low (e.g. in a low guard), a hit to their torso or head will have gone over.
-- The same landing spot can be either tier depending on path. A thrust to the torso that goes over the opponent's arms is "above the arms"; a thrust to the same spot that goes under their arms is "below the arms."
-- Hits *to* the arms and hands follow the same logic: the top of the forearm, hand, or arm is "above the arms"; the underside is "below the arms." The director judges the surface struck.
-- Legs are always legs, regardless of arm position or blade path.
+- The sword arm is whichever arm is holding the sword at the moment the hit lands.
+- The shoulder belongs to the arm on that side.
+- All targets within a tier are equal. A cut to the sword hand and a cut to the head are both Tier 1, so a double between them is not decided at the Target layer.
 
 Target tier affects **priority only**. It does not change point values; a cut to the leg is still worth 2 points if it lands clean.
 
@@ -281,22 +280,22 @@ Fencers and their coaches have the following rights during matches:
 
 ## Full-stack examples
 
-- Counterattack thrust to the head vs. attack rising cut to the underside of the forearm: counterattack wins at the Target layer (head is above the opponent's arms, underside of the forearm is below). Tactic is not consulted. (2 points to the counterattacker.)
-- Attack cut to the top of the forearm vs. counterattack cut to the head: top of the forearm and head are both "above the arms," so same Target tier; attack wins at the Tactic layer. (2 points to the attacker.)
-- Opponent's hands held high; attack cut to their chest (below their arms) vs. counterattack cut to the top of the attacker's hands (above the arms): counterattack wins at the Target layer. (2 points to the counterattacker.)
-- Attack thrust to the torso that goes over the opponent's arms vs. counterattack thrust to the torso that goes under the attacker's arms: over the arms beats under at the Target layer. Tactic is not consulted. (2 points to the attacker.)
+- Counterattack thrust to the head vs. attack cut to the leg: head (Tier 1) beats leg (Tier 3) at the Target layer. Tactic is not consulted. (1 point to the counterattacker.)
+- Attack cut to the off arm vs. counterattack cut to the sword hand: sword arm (Tier 1) beats off arm (Tier 2) at the Target layer. (2 points to the counterattacker.)
+- Attack thrust to the leg vs. counterattack cut to the off arm: off arm (Tier 2) beats leg (Tier 3) at the Target layer, even though the leg hit was the attack and a thrust. (2 points to the counterattacker.)
+- Attack cut to the sword forearm vs. counterattack cut to the head: both Tier 1; attack wins at the Tactic layer. (2 points to the attacker.)
 - Attack cut to the torso vs. counterattack thrust to the torso: same Target tier; attack wins at the Tactic layer. (2 points to the attacker.)
-- Attack thrust to the torso vs. attack cut to the torso: same Target and Tactic; thrust wins at the Action layer. (2 points to the thruster.)
+- Attack thrust to the torso vs. attack cut to the torso: same Target and Tactic; thrust wins at the Action layer. (1 point to the thruster.)
 
 ## Target tier examples
 
-*Example:* Fencer A is in a high guard. Fencer B thrusts to the face of Fencer A while Fencer A cuts down to the arms of Fencer B; A's hit lands above arms and B's hit is below. A's action wins the Target layer.
+*Example:* Fencer A holds the off hand forward to guard. Fencer B cuts A's off forearm while A cuts B on the head. A's hit is Tier 1 (head); B's is Tier 2 (off arm). A's action wins the Target layer.
 
-*Example:* Fencer A is in a low guard with hands at the hip. Fencer B cuts A on the chest while A cuts B on the top of the forearm. B's chest hit is above A's arms; A's hit is on top of B's forearm, also "above the arms." Same tier; move to the Tactic layer.
+*Example:* Fencer B cuts A on the chest while A cuts B on the sword hand. Torso and sword arm are both Tier 1. Same tier; move to the Tactic layer.
 
-*Example:* Fencer A is in a high guard. Fencer B makes a rising cut to the underside of A's forearms while A cuts B on the head. A's head hit is above B's arms; B's hit is under A's arms. A's action wins the Target layer.
+*Example:* Fencer A is in a high guard. Fencer B makes a rising cut to the underside of A's sword forearm while A cuts B on the head. Both hits are Tier 1; the path of the blade does not matter. Same tier; move to the Tactic layer.
 
-*Example:* Both fencers thrust to the torso and both land. Fencer A's thrust passed over B's arms; Fencer B's thrust passed under A's arms. Same landing area, but A's action is "above the arms" and B's is "below." A's action wins the Target layer.
+*Example:* Fencer A cuts B on the thigh while B cuts A's off hand. A's hit is Tier 3 (leg); B's is Tier 2 (off arm). B's action wins the Target layer.
 
 ---
 
@@ -315,9 +314,10 @@ Making calls:
 
 - Calls should be made as quickly as possible; if you are sure about a call, make it right away.
 - Announce calls in the order the rules evaluate them: **(1)** which hits landed and were quality, **(2)** whether the exchange is a clean hit, a double, or a hit-plus-afterblow, **(3)** for a double, which priority layer decided it, **(4)** for an afterblow, whether it was valid and why, **(5)** the point value awarded.
-  - Example: "Two hits. Double. Both to the head. Attack from the right, counterattack from the left. Two points right."
-  - Example: "Hit right, then afterblow left. Afterblow chambered, too late. Two points right."
-  - Example: "Hit right, afterblow left, in time. Two minus one, one point right."
+  - Example: "Two hits. Double. Both cuts to the head. Attack from the right, counterattack from the left. Two points right."
+  - Example: "Cut right, then afterblow left. Afterblow chambered, too late. Two points right."
+  - Example: "Cut right, afterblow left, in time. Two minus one, one point right."
+  - Example: "Thrust right, afterblow left, in time. One minus one, no points."
 - When ruling an afterblow "too late," cite one of the five criteria in Section 1.3. Avoid the word "tempo."
 - When ruling a hit "no quality," cite one of the criteria in Section 1.4.
 - If you didn't see something or the exchange was too messy to call, say that instead of "no quality."
@@ -331,11 +331,11 @@ If there is a dispute about rules, the director should consult the rulebook. If 
 
 # Appendix D: Priority and Afterblow FAQ
 
-**Why are target tiers relative to arm position instead of fixed body zones?**
-Because the arms are the sword's route to the target. A hit that lands above where the opponent's arms currently are had to get past their weapon to land; a hit below their arms did not. Rewarding "above the arms" rewards the fencer who actually beat the opponent's structure, and it means a rising cut, a snipe underneath a high guard, or a thrust slipped under the arms does not win a double against a hit that went over the top, even to the same landing spot. It also makes the call observable: the director only needs to see where the opponent's hands were when the hit landed.
+**Why are target tiers fixed body zones instead of over and under the arms, as in longsword?**
+Because with only one hand on the weapon, whether a hit went over or under the arms is much harder to observe. In [longsword](../Longsword/Tournament_Rules.md#16-target-areas-and-target-tiers), both hands on the grip keep the arms together as a single line to judge a hit against; a one-handed fencer's sword arm and off arm are held apart, so there is no such line. Fixed body zones keep the call observable: the director only needs to see where the hit landed, not the blade's path or where the opponent's arms were at that moment. The head, torso, and sword arm are the primary targets. A hit to the off arm does not win a double against one of them, and a hit to the leg loses to everything else.
 
 **Why is the priority stack layered instead of a single list?**
-So that every double resolves on exactly one observable difference and the director can say which one. "Over the arms beats under the arms" is easier to see and to explain than weighing a head thrust against a leg cut in the abstract. Work down the layers and stop at the first difference.
+So that every double resolves on exactly one observable difference and the director can say which one. "Sword arm beats leg" is easier to see and to explain than weighing a head thrust against a leg cut in the abstract. Work down the layers and stop at the first difference.
 
 **What is the difference between a double and an afterblow here?**
 Timing of the *start* of the second action. If your action was already committed and travelling when the opponent's hit landed, it is a double and priority decides it. If you started after being hit, it is an afterblow: priority is not consulted, and your only possible result is deducting 1 point from the hit you took.
@@ -344,10 +344,10 @@ Timing of the *start* of the second action. If your action was already committed
 No, by definition. A counterattack is launched into the opponent's attack, so if it lands it is a double and priority decides it. If your counterattack does not land (it missed, fell short, or was parried) while the opponent's hit did land, you will almost certainly have to re-chamber before you can strike again, and that makes the follow-up too late. The afterblow is primarily for a fencer who attempted to defend themselves to punish risky aggression.
 
 **Why does the afterblow deduct rather than cancel?**
-A touch with a valid afterblow still nets 1 point. This keeps the initial touch worth something — hitting first always pays — while the afterblow halves its value. The afterblow is a consolation, not a strategy: it can never earn points of its own.
+A cut with a valid afterblow still nets 1 point; a thrust with a valid afterblow nets 0. This keeps a clean first cut worth something while the afterblow halves its value, and keeps cuts strictly better than thrusts. The afterblow is a consolation, not a strategy: it can never earn points of its own.
 
 **Doesn't right of way encourage people to attack suicidally?**
-We are playing a game in which there is no option of retreat; at some point someone has to attack. It is the defender's responsibility to attempt to prevent themselves from getting hit. If they instead choose to throw their own attack and the result is a double, the defender will not be rewarded. Target priority (legs and under-the-arm hits lose) keeps the riskiest attacks from being rewarded.
+We are playing a game in which there is no option of retreat; at some point someone has to attack. It is the defender's responsibility to attempt to prevent themselves from getting hit. If they instead choose to throw their own attack and the result is a double, the defender will not be rewarded. Target priority (leg and off-arm hits lose) keeps the riskiest attacks from being rewarded.
 
 **If attack beats counterattack, doesn't that remove counterattacks?**
 No. Counterattacks are still viable, both with and without opposition. You just need to not get hit while you do them. Counterattacks to a higher target tier also *beat* attacks to a lower tier, because Target is evaluated before Tactic.

@@ -23,9 +23,10 @@ Every valid hit is assigned a point value based on how it was delivered.
 
 | Event | Points |
 | :---- | :---- |
-| Disarm, or dropped weapon (excluding for safety) | 2 |
 | Out of bounds (opponent steps outside of the designated ring) | 2 |
 | Penalty (opponent is issued a red card) | 2 |
+
+- Disarms and dropped weapons do not score. Halt is called as soon as a fencer loses their weapon.
 
 ## 1.2: Exchange Outcomes
 
@@ -99,7 +100,7 @@ Priority is layered. Compare the two actions one layer at a time, starting from 
 
 | Layer | Order of priority (highest first) |
 | :---- | :---- |
-| **1. Target** | Sword arm, head, torso > Legs > Off arm (see Section 1.6) |
+| **1. Target** | Head, torso, sword arm > Off arm > Legs (see Section 1.6) |
 | **2. Action** | Thrust > Cut |
 | **3. Tactic** | Attack > Counterattack > Riposte > Renewal (see Appendix A) |
 
@@ -119,9 +120,9 @@ Target tiers are **anatomical**. The tier is decided only by where the hit lands
 
 | Tier | Targets | Definition |
 | :---- | :---- | :---- |
-| 1 | **Sword arm, head, torso** | The sword arm from the shoulder to the hand, including the sword hand; the head and neck; the torso (as defined in Section 1.1). |
-| 2 | **Legs** | A hit that lands below the hip and above the ankle. |
-| 3 | **Off arm** | The arm not holding the sword, from the shoulder to the hand, including the off hand. |
+| 1 | **Head, torso, sword arm** | The head and neck; the torso (as defined in Section 1.1); the sword arm from the shoulder to the hand, including the sword hand. |
+| 2 | **Off arm** | The arm not holding the sword, from the shoulder to the hand, including the off hand. |
+| 3 | **Legs** | A hit that lands below the hip and above the ankle. |
 
 - The sword arm is whichever arm is holding the sword at the moment the hit lands.
 - The shoulder belongs to the arm on that side.
@@ -136,7 +137,7 @@ Target tier affects **priority only**. It does not change point values; a cut to
 - Scoring actions from a grapple include:
   - Striking with the blade of the sword (cuts to the body do not score, per Section 1.6)
   - Stabbing with the sword
-  - Disarm with separation
+- Disarms are not a scoring action (see Section 1.1).
 - The first offensive action following a prolonged bind or broken grapple is considered the attack for the purposes of priority.
 - Pommel strikes are not a scoring action. Intentional contact with the pommel will result in a red card.
 - No takedowns. An intentional takedown will result in a red card, with immediate escalation to black at director's discretion.
@@ -284,9 +285,9 @@ Fencers and their coaches have the following rights during matches:
 
 ## Full-stack examples
 
-- Counterattack thrust to the head vs. attack cut to the leg: head (Tier 1) beats leg (Tier 2) at the Target layer. Action and Tactic are not consulted. (2 points to the counterattacker.)
-- Attack thrust to the leg vs. counterattack cut to the sword arm: sword arm (Tier 1) beats leg (Tier 2) at the Target layer, even though the thrust would have won at the Action layer. (1 point to the counterattacker.)
-- Attack thrust to the off arm vs. counterattack cut to the leg: leg (Tier 2) beats off arm (Tier 3) at the Target layer, even though the attack was a thrust. (1 point to the counterattacker.)
+- Counterattack thrust to the head vs. attack cut to the leg: head (Tier 1) beats leg (Tier 3) at the Target layer. Action and Tactic are not consulted. (2 points to the counterattacker.)
+- Attack thrust to the leg vs. counterattack cut to the sword arm: sword arm (Tier 1) beats leg (Tier 3) at the Target layer, even though the thrust would have won at the Action layer. (1 point to the counterattacker.)
+- Attack thrust to the leg vs. counterattack cut to the off arm: off arm (Tier 2) beats leg (Tier 3) at the Target layer, even though the attack was a thrust. (1 point to the counterattacker.)
 - Attack thrust to the torso vs. counterattack cut to the sword forearm: both Tier 1; thrust wins at the Action layer. (2 points to the attacker.)
 - Attack cut to the head vs. counterattack thrust to the torso: both Tier 1; the thrust wins at the Action layer, even though it was the counterattack. (2 points to the counterattacker.)
 - Attack cut to the torso vs. counterattack thrust to the leg: not a double. The cut to the body is not a valid hit (Section 1.6), so the thrust is a clean hit. (2 points to the counterattacker.)
@@ -295,13 +296,13 @@ Fencers and their coaches have the following rights during matches:
 
 ## Target tier examples
 
-*Example:* Fencer A holds the off hand forward to guard. Fencer B thrusts to A's off forearm while A thrusts B in the chest. A's hit is Tier 1 (torso); B's is Tier 3 (off arm). A's action wins the Target layer.
+*Example:* Fencer A holds the off hand forward to guard. Fencer B thrusts to A's off forearm while A thrusts B in the chest. A's hit is Tier 1 (torso); B's is Tier 2 (off arm). A's action wins the Target layer.
 
 *Example:* Fencer B thrusts A in the chest while A thrusts B on the sword hand. Torso and sword arm are both Tier 1. Same tier and same action; move to the Tactic layer.
 
-*Example:* Fencer B cuts A on the thigh while A cuts B on the head. A's hit is Tier 1 (head); B's is Tier 2 (leg). A's action wins the Target layer.
+*Example:* Fencer B cuts A on the thigh while A cuts B on the head. A's hit is Tier 1 (head); B's is Tier 3 (leg). A's action wins the Target layer.
 
-*Example:* Fencer A thrusts to B's knee while B thrusts to A's off hand. A's hit is Tier 2 (leg); B's is Tier 3 (off arm). A's action wins the Target layer.
+*Example:* Fencer A thrusts to B's knee while B thrusts to A's off hand. A's hit is Tier 3 (leg); B's is Tier 2 (off arm). B's action wins the Target layer.
 
 ---
 
@@ -337,8 +338,8 @@ If there is a dispute about rules, the director should consult the rulebook. If 
 
 # Appendix D: Priority and Afterblow FAQ
 
-**Why are target tiers fixed body zones?**
-Because the call is observable: the director only needs to see where the hit landed, not the blade's path or where the opponent's arms were at that moment. The sword arm, head, and torso are the primary targets. A hit to the leg does not win a double against one of them, and a hit to the off arm loses to everything else.
+**Why are target tiers fixed body zones instead of over and under the arms, as in longsword?**
+Because with only one hand on the weapon, whether a hit went over or under the arms is much harder to observe. In [longsword](../Longsword/Tournament_Rules.md#16-target-areas-and-target-tiers), both hands on the grip keep the arms together as a single line to judge a hit against; a one-handed fencer's sword arm and off arm are held apart, so there is no such line. Fixed body zones keep the call observable: the director only needs to see where the hit landed, not the blade's path or where the opponent's arms were at that moment. The head, torso, and sword arm are the primary targets. A hit to the off arm does not win a double against one of them, and a hit to the leg loses to everything else.
 
 **Why is the priority stack layered instead of a single list?**
 So that every double resolves on exactly one observable difference and the director can say which one. "Sword arm beats leg" is easier to see and to explain than weighing a head thrust against a leg cut in the abstract. Work down the layers and stop at the first difference.
