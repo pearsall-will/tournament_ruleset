@@ -15,8 +15,6 @@ Every valid hit is assigned a point value based on how it was delivered.
 | Thrust | 2 |
 | Cut (head, neck, arms, hands, or legs) | 1 |
 | Cut to the body | 0 (not a valid hit) |
-| Slice to the head, neck, or sword arm | 1 |
-| Slice to any other target | 0 (maintains priority) |
 
 - The rapier is a one-handed weapon; there is no hand-based distinction in this ruleset. Use of the off hand is governed by Section 1.7.
 - "The body" means the torso: chest, abdomen, sides, and back, from the base of the neck down to the hips, not including the arms. Thrusts to the body score normally; cuts to the body never score (see Section 1.6).
@@ -59,7 +57,7 @@ An afterblow is valid only if **all** of the following are met:
 2. It lands within approximately 2 seconds of the initial hit.
 3. The afterblowing fencer takes no more than one step during the afterblow.
 4. There is **no chambering action** (as defined in Appendix A) between the initial hit landing and the afterblow. The afterblow must go directly from wherever the sword is to the target.
-5. The afterblow is itself a valid scoring action (a thrust, a cut to a scoring target, a slice to the head, neck, or sword arm, or any scoring hit from a grapple). A cut to the body, or a slice to any other target, is not a valid scoring action and does not deduct.
+5. The afterblow is itself a valid scoring action (a thrust, a cut to a scoring target, or any scoring hit from a grapple). A cut to the body, or a slice to any target, is not a valid scoring action and does not deduct.
 
 ***Note:** Requirement 4 is the practical teeth of this rule. If your response to being hit requires you to pull the sword back before striking, you cannot afterblow. A counterattack that does not land as a double (i.e., it was thrown but missed, fell short, or was parried while the opponent's hit landed) will almost certainly require a re-chambering action before a new action can be launched, and that new action is therefore too late.*
 
@@ -75,7 +73,7 @@ Cut - A percussive action delivered with the edge of the sword
 
 Thrust - A percussive action delivered with the tip of the sword
 
-Slice - An action with the edge of the sword which may include sliding action across the surface or pressure against the target, but no percussive hit
+Slice - An action with the edge of the sword which may include sliding action across the surface or pressure against the target, but no percussive hit. Slices are not scoring actions and have no effect on priority.
 
 ***Hit quality requirements***
 
@@ -92,19 +90,6 @@ Impact strength/power/speed is not a quality requirement. A cut being called no 
 
 **Thrust:**
 There are no specific quality requirements for a thrust. If the thrust was seen by a judge, it was quality.
-
-**Slice:**
-A slice will be considered quality if:
-
-- The edge of the blade is deliberately placed on the target, followed by a push, pull, or sawing motion along it.
-- The slice makes contact with a valid target area.
-
-Scoring depends on where the slice lands (Section 1.6):
-
-- A slice to the **head, neck, or sword arm** (including the sword hand) is a scoring action worth **1 point**.
-- A slice to **any other target** (the body, the legs, or the off arm) is not a scoring action, but maintains priority: a valid hit following it is considered the attack. See Appendix A.
-
-For priority purposes, a scoring slice is treated as a cut at the Action layer.
 
 ## 1.5: Priority
 
@@ -272,7 +257,6 @@ Fencers and their coaches have the following rights during matches:
 - **From the bind/grapple** - In the event that an exchange involves a prolonged bind or broken grapple, the first offensive action following the bind or broken grapple shall be considered the attack.
 - **Beating the blade** - An attack upon the blade prevents the action from being reset by a chambering action. For an action to be considered an attack to the blade, it must have otherwise not hit the opponent if the blade was not there. Where it is difficult to tell if an action was a blade beat or a parry, the judges shall rule the action a parry. A failed, disengaged, or missed beat always ends the attack, and the following action will be considered a renewal.
 - **Point in line** - Extending the point straight forward does not grant priority in this ruleset. A fencer with a fully extended point is subject to the same conventions as a fencer in any other position.
-- **Slicing** - A slice to the head, neck, or sword arm is a scoring action in its own right (1 point, see Section 1.4). A slice to any other target is not a scoring action, but a valid hit after it will be considered the attack instead of a renewal, and therefore gains tactical priority.
 
 ***Counterattack** - offensive action into opponent's offensive action*
 
