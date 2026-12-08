@@ -184,7 +184,7 @@ If multiple cards are issued in a single exchange, they shall be issued in order
 | Self-calling; Equipment failure (same failure 3 times); Failing gear check (card for each failure); False start; Delay of match | No | Yellow |
 | Exposing back of head; Acting after halt | Yes | Yellow |
 | Intentional contact with the crossguard; Intentional contact with the pommel; Striking to back of head; Striking to spine | Yes | Red |
-| Unsportsmanlike conduct | No | Red or black, director's discretion |
+| Unsportsmanlike conduct | Yes | Red or black, director's discretion |
 | Excessive force; Dangerous action; Intentional takedown | Yes | Red or black, director's discretion |
 | Sword throwing; Kicking; Striking with a body part other than sword to deal percussive damage; Intentional contact with the crossguard and/or pommel in "murder strike" style (one or both hands holding the blade) | N/A | Black |
 
