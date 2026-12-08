@@ -70,8 +70,11 @@ An afterblow is valid only if **all** of the following are met:
 A "valid hit" is a cut or thrust that meets the hit quality requirements below and lands on a valid target (Section 1.6). A cut to the body is never a valid hit.
 
 ***Offensive blade action definitions***
+
 Cut - A percussive action delivered with the edge of the sword
+
 Thrust - A percussive action delivered with the tip of the sword
+
 Slice - An action with the edge of the sword which may include sliding action across the surface or pressure against the target, but no percussive hit
 
 ***Hit quality requirements***
