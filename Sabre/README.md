@@ -1,6 +1,6 @@
-# Death Pool Sabre Ruleset
+# Vermont HEMA Open Sabre Ruleset
 
-*Adapted for sabre from the Death Pool Longsword Ruleset, itself derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). The hand-based scoring layer of the longsword ruleset does not apply to a one-handed weapon and has been removed.*
+*Adapted for sabre from the Vermont HEMA Open Longsword Ruleset, itself derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). The hand-based scoring layer of the longsword ruleset does not apply to a one-handed weapon and has been removed.*
 
 ## Design Goals
 

@@ -1,6 +1,6 @@
-# Death Pool Sabre Ruleset: Tournament Rules
+# Vermont HEMA Open Sabre Ruleset: Tournament Rules
 
-*Part of the [Death Pool Sabre Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Gear Requirements](Gear_Requirements.md).*
+*Part of the [Vermont HEMA Open Sabre Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Gear Requirements](Gear_Requirements.md).*
 
 ---
 

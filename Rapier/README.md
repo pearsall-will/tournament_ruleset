@@ -1,6 +1,6 @@
-# Death Pool Rapier Ruleset
+# Vermont HEMA Open Rapier Ruleset
 
-*Adapted for rapier from the Death Pool Longsword Ruleset, itself derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). The hand-based scoring layer of the longsword ruleset does not apply to a one-handed weapon; the two-tier value split is carried by thrust vs. cut instead.*
+*Adapted for rapier from the Vermont HEMA Open Longsword Ruleset, itself derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). The hand-based scoring layer of the longsword ruleset does not apply to a one-handed weapon; the two-tier value split is carried by thrust vs. cut instead.*
 
 ## Design Goals
 

@@ -1,4 +1,4 @@
-# Death Pool Longsword Ruleset
+# Vermont HEMA Open Longsword Ruleset
 
 *Derived from the Revolution Rumble 2025 rules (Bucks Historical Longsword). Scoring, priority, afterblow, and tournament structure have been rewritten; hit quality, penalties, gear, and court logistics are carried over with minimal changes.*
 

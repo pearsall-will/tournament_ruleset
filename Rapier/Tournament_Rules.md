@@ -1,6 +1,6 @@
-# Death Pool Rapier Ruleset: Tournament Rules
+# Vermont HEMA Open Rapier Ruleset: Tournament Rules
 
-*Part of the [Death Pool Rapier Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Gear Requirements](Gear_Requirements.md).*
+*Part of the [Vermont HEMA Open Rapier Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Gear Requirements](Gear_Requirements.md).*
 
 ---
 

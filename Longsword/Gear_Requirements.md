@@ -1,6 +1,6 @@
-# Death Pool Longsword Ruleset: Gear Requirements
+# Vermont HEMA Open Longsword Ruleset: Gear Requirements
 
-*Part of the [Death Pool Longsword Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Tournament Rules](Tournament_Rules.md).*
+*Part of the [Vermont HEMA Open Longsword Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Tournament Rules](Tournament_Rules.md).*
 
 *All gear is inspected at gear check. Each failure results in a yellow card in the fencer's first match and must be corrected before the fencer may fence; see [Tournament Rules §2.3](Tournament_Rules.md#23-definitions).*
 

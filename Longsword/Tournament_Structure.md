@@ -1,6 +1,6 @@
-# Death Pool Longsword Ruleset: Tournament Structure
+# Vermont HEMA Open Longsword Ruleset: Tournament Structure
 
-*Part of the [Death Pool Longsword Ruleset](README.md). See also [Gear Requirements](Gear_Requirements.md) and [Tournament Rules](Tournament_Rules.md).*
+*Part of the [Vermont HEMA Open Longsword Ruleset](README.md). See also [Gear Requirements](Gear_Requirements.md) and [Tournament Rules](Tournament_Rules.md).*
 
 ---
 

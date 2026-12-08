@@ -1,6 +1,6 @@
 # Vermont HEMA Open Tournament Rulesets
 
-Death Pool rulesets for each weapon event. Each weapon folder contains three documents:
+Vermont HEMA Open rulesets for each weapon event. Each weapon folder contains three documents:
 
 - **Tournament Structure** - fencing area, match format, court staff, RMDP pools and bracket, conflict of interest.
 - **Gear Requirements** - protective gear, weapon specifications, tip regulations.
