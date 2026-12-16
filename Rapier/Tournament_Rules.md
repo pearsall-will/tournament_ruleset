@@ -1,6 +1,6 @@
 # Vermont HEMA Open Rapier Ruleset: Tournament Rules
 
-*Part of the [Vermont HEMA Open Rapier Ruleset](README.md). See also [Tournament Structure](Tournament_Structure.md) and [Gear Requirements](Gear_Requirements.md).*
+*Part of the [Vermont HEMA Open Rapier Ruleset](README.md). See also [Tournament Structure](../Tournament_Structure.md) (shared by all weapons) and [Gear Requirements](Gear_Requirements.md).*
 
 ---
 
@@ -40,7 +40,9 @@ Each exchange resolves to one of the following:
 | Hit followed by a valid afterblow | Initial hit scores its value **minus 1** (minimum 0). Afterblow scores nothing on its own. |
 | Hit followed by an afterblow that is too late (per Section 1.3) | Initial hit scores its full value. |
 
-Matches are **first to 8 points in pools** and **first to 12 points in eliminations**. See [Tournament Structure §1.2](Tournament_Structure.md#12-matches) for time limits and tiebreakers.
+Matches are **first to 8 points in pools** and **first to 12 points in eliminations**. See [Tournament Structure §1.2](../Tournament_Structure.md#12-matches) for time limits and tiebreakers.
+
+Team relay matches are **first to 15 points**. Each team switches fencers when the opposing team reaches **5** and **10**. See [Teams Rules](../Teams_Rules.md).
 
 ## 1.3: Double Hits vs. Afterblows
 
@@ -57,7 +59,7 @@ An afterblow is valid only if **all** of the following are met:
 1. It begins after the initial hit lands. (If it was already in progress, it is a double, not an afterblow.)
 2. It lands within approximately 2 seconds of the initial hit.
 3. The afterblowing fencer takes no more than one step during the afterblow.
-4. There is **no chambering action** (as defined in Appendix A) between the initial hit landing and the afterblow. The afterblow must go directly from wherever the sword is to the target.
+4. There is **no chambering action** (an action that brings the tip of the sword and the hands away from the opponent) between the initial hit landing and the afterblow. The afterblow must go directly from wherever the sword is to the target.
 5. The afterblow is itself a valid scoring action (a thrust, a cut to a scoring target, or any scoring hit from a grapple). A cut to the body, or a slice to any target, is not a valid scoring action and does not deduct.
 
 ***Note:** Requirement 4 is the practical teeth of this rule. If your response to being hit requires you to pull the sword back before striking, you cannot afterblow. A counterattack that does not land as a double (i.e., it was thrown but missed, fell short, or was parried while the opponent's hit landed) will almost certainly require a re-chambering action before a new action can be launched, and that new action is therefore too late.*
@@ -102,11 +104,11 @@ Priority is layered. Compare the two actions one layer at a time, starting from 
 | :---- | :---- |
 | **1. Target** | Head, torso, sword arm > Off arm > Legs (see Section 1.6) |
 | **2. Action** | Thrust > Cut |
-| **3. Tactic** | Attack > Counterattack > Riposte > Renewal (see Appendix A) |
+| **3. Tactic** | Attack > Counterattack > Riposte > Renewal |
 
 If the two actions are identical at every layer, the double is simultaneous and scores 0.
 
-***Note:** "Priority" is a property of an action, not a fencer. See Appendix A for detailed tactical definitions, Appendix B for worked examples, and Appendix D for the priority FAQ.*
+***Note:** "Priority" is a property of an action, not a fencer.*
 
 ## 1.6: Target Areas and Target Tiers
 
@@ -228,133 +230,4 @@ Fencers and their coaches have the following rights during matches:
 - The right to ask the director why they called an afterblow "too late." The director must cite one of the criteria in Section 1.3; if they cannot, the ruling will be overturned.
 - The right to ask the director why they called a hit "no quality." The director must cite one of the criteria in Section 1.4; if they cannot, the ruling will be overturned.
 - The right to ask the director which priority layer decided a double. The director must name the layer and the observed difference.
-- The right to request a change in judging staff before the match starts due to perceived [conflict of interest](Tournament_Structure.md#appendix-a-conflict-of-interest) (may be denied depending on staffing).
-
----
-
-# Appendix A: Detailed Tactical Definitions for Priority Convention
-
-*Note: "Priority" is a property of an action, not a fencer. If fencer A attacks fencer B, it is more appropriate to say "fencer A's action has priority" than "fencer A has priority."*
-
-*These definitions govern the **Tactic** layer of priority (Section 1.5) and the **chambering** requirement for afterblows (Section 1.3).*
-
-***Attack** - offensive action*
-
-- Priority shall be granted to the first action that represents the final decision to commit forward. **The final decision to commit is an expression of forward hand movement**: the attack is judged by the hands and sword driving toward the opponent, not by the feet.
-  - The final decision to commit forward shall grant priority regardless of the actions leading up to the final action (whether the fencer was advancing, retreating, or stationary).
-  - No step is required to gain priority. An attack thrown from a standstill, or even while stepping back, is still the attack if its forward hand movement began first.
-  - Footwork is not consulted when determining the attack. It may inform the director's read of an ambiguous exchange, but the call is made on which fencer's hands committed forward first.
-- An attack will be reset via a "chambering" action. If after the hands have committed forward the sword moves backwards during the attacking action, that shows that the action was not the fencer's final decision to commit, and the subsequent action will be considered a renewal.
-  - **A chamber is defined as an action that brings the tip of the sword and the hands away from the opponent.** This same definition is used to invalidate afterblows.
-  - If the defender lands an attack during this chambering motion, it will be considered an attack in preparation and will claim priority.
-  - If a fencer re-chambers during their final approach to attack, they have given up their attack priority, and the following action will be considered a renewal. Example: fencer on the right attacks with a cut from the right, pulls back before their cut lands (feints), and attacks the left side landing a hit:
-    - R feint -> L hits -> R hits = Attack right no, counterattack left yes, renewal right yes (point Left)
-    - R feint -> L and R hit simultaneously = Attack right no, counterattack left yes, renewal right yes (point Left)
-    - R feint -> R hits -> L starts after = Attack right yes; L's hit is evaluated as an afterblow (Section 1.3), not a double
-  - The blade does not need to go directly straight to the target to maintain priority; it can travel in a curved path, as long as it does not go backwards.
-
-*Special cases:*
-
-- **From the bind/grapple** - In the event that an exchange involves a prolonged bind or broken grapple, the first offensive action following the bind or broken grapple shall be considered the attack.
-- **Beating the blade** - An attack upon the blade prevents the action from being reset by a chambering action. For an action to be considered an attack to the blade, it must have otherwise not hit the opponent if the blade was not there. Where it is difficult to tell if an action was a blade beat or a parry, the judges shall rule the action a parry. A failed, disengaged, or missed beat always ends the attack, and the following action will be considered a renewal.
-- **Point in line** - Extending the point straight forward does not grant priority in this ruleset. A fencer with a fully extended point is subject to the same conventions as a fencer in any other position.
-
-***Counterattack** - offensive action into opponent's offensive action*
-
-- An offensive action is considered a counterattack if:
-  - It is made after the opponent has made their final decision to commit forward (i.e., the opponent's forward hand movement began first), and is already in progress when the opponent's hit lands (otherwise it is an afterblow, see Section 1.3).
-
-***Riposte** - offensive action immediately following a defensive blade action*
-
-- Parry - a blade action that prevents the defender from being hit by the initial attack.
-  - If the parry arrests the attack's momentum or diverts it from its original target, the defender's next immediate action will be considered the riposte, and any further contact from the opponent's blade will be considered a renewal.
-  - If the attack lands before or simultaneously to the parry making contact, or if a cut continues to the same target without stopping, then the parry is unsuccessful and the original attack will be scored.
-
-***Renewal** - continuation after a finished attack*
-
-- An offensive action is considered a renewal if:
-  - It is thrown after an initial attack has fallen short and therefore ended.
-  - It is thrown after an attack has been parried, or pushed through after the parry has arrested the momentum of the attack.
-  - An attack is pulled or re-chambered after the fencer has made the final decision to commit.
-
----
-
-# Appendix B: Worked Priority Examples
-
-*All examples assume a double hit (both actions in progress, both land, per Section 1.3). Work down the layers — Target, Action, Tactic — and stop at the first difference.*
-
-## Full-stack examples
-
-- Counterattack thrust to the head vs. attack cut to the leg: head (Tier 1) beats leg (Tier 3) at the Target layer. Action and Tactic are not consulted. (2 points to the counterattacker.)
-- Attack thrust to the leg vs. counterattack cut to the sword arm: sword arm (Tier 1) beats leg (Tier 3) at the Target layer, even though the thrust would have won at the Action layer. (1 point to the counterattacker.)
-- Attack thrust to the leg vs. counterattack cut to the off arm: off arm (Tier 2) beats leg (Tier 3) at the Target layer, even though the attack was a thrust. (1 point to the counterattacker.)
-- Attack thrust to the torso vs. counterattack cut to the sword forearm: both Tier 1; thrust wins at the Action layer. (2 points to the attacker.)
-- Attack cut to the head vs. counterattack thrust to the torso: both Tier 1; the thrust wins at the Action layer, even though it was the counterattack. (2 points to the counterattacker.)
-- Attack cut to the torso vs. counterattack thrust to the leg: not a double. The cut to the body is not a valid hit (Section 1.6), so the thrust is a clean hit. (2 points to the counterattacker.)
-- Attack cut to the sword forearm vs. counterattack cut to the head: both Tier 1, and both are cuts; attack wins at the Tactic layer. (1 point to the attacker.)
-- Attack thrust to the head vs. counterattack thrust to the head: same Target and Action; attack wins at the Tactic layer. (2 points to the attacker.)
-
-## Target tier examples
-
-*Example:* Fencer A holds the off hand forward to guard. Fencer B thrusts to A's off forearm while A thrusts B in the chest. A's hit is Tier 1 (torso); B's is Tier 2 (off arm). A's action wins the Target layer.
-
-*Example:* Fencer B thrusts A in the chest while A thrusts B on the sword hand. Torso and sword arm are both Tier 1. Same tier and same action; move to the Tactic layer.
-
-*Example:* Fencer B cuts A on the thigh while A cuts B on the head. A's hit is Tier 1 (head); B's is Tier 3 (leg). A's action wins the Target layer.
-
-*Example:* Fencer A thrusts to B's knee while B thrusts to A's off hand. A's hit is Tier 3 (leg); B's is Tier 2 (off arm). B's action wins the Target layer.
-
----
-
-# Appendix C: Director Style Guide
-
-Start and stop of match and exchange:
-
-- Refer to each competitor as "fencer" rather than "fighter."
-- Say "fence" instead of "fight" to indicate when action should begin.
-- The director does not need to wait for positive confirmation after saying "fencers ready"; it is the prerogative of the fencers to say they are not ready.
-- The director does not need confirmation that the judge or table is ready before an exchange, except at the start of the match or after a long break.
-- The director or judge shall repeat the score between each exchange.
-- "Halt", "Hold", "Point", and "stop" are all acceptable, as long as said loudly. Say it once; repeat only if the fencers do not stop.
-
-Making calls:
-
-- Calls should be made as quickly as possible; if you are sure about a call, make it right away.
-- Announce calls in the order the rules evaluate them: **(1)** which hits landed and were quality, **(2)** whether the exchange is a clean hit, a double, or a hit-plus-afterblow, **(3)** for a double, which priority layer decided it, **(4)** for an afterblow, whether it was valid and why, **(5)** the point value awarded.
-  - Example: "Two hits. Double. Both thrusts to the chest. Attack from the right, counterattack from the left. Two points right."
-  - Example: "Thrust right, then afterblow left. Afterblow chambered, too late. Two points right."
-  - Example: "Thrust right, afterblow left, in time. Two minus one, one point right."
-  - Example: "Cut left to the body, no score. Thrust right to the arm. Two points right."
-- When ruling an afterblow "too late," cite one of the five criteria in Section 1.3. Avoid the word "tempo."
-- When ruling a hit "no quality," cite one of the criteria in Section 1.4.
-- If you didn't see something or the exchange was too messy to call, say that instead of "no quality."
-- When discussing what call to make with the judge, remain at your starting positions so fencers and spectators can hear. Keep discussions brief; if it is not quickly reconcilable, the exchange was unclear and should be thrown out.
-
-Judge: Indicate which side you saw land a valid hit and, if you can, whether the second hit started before or after the first landed. No need to offer other information unless necessary or asked.
-
-If there is a dispute about rules, the director should consult the rulebook. If the relevant rule cannot be located, the director shall consult the tournament manager.
-
----
-
-# Appendix D: Priority and Afterblow FAQ
-
-**Why are target tiers fixed body zones instead of over and under the arms, as in longsword?**
-Because with only one hand on the weapon, whether a hit went over or under the arms is much harder to observe. In [longsword](../Longsword/Tournament_Rules.md#16-target-areas-and-target-tiers), both hands on the grip keep the arms together as a single line to judge a hit against; a one-handed fencer's sword arm and off arm are held apart, so there is no such line. Fixed body zones keep the call observable: the director only needs to see where the hit landed, not the blade's path or where the opponent's arms were at that moment. The head, torso, and sword arm are the primary targets. A hit to the off arm does not win a double against one of them, and a hit to the leg loses to everything else.
-
-**Why is the priority stack layered instead of a single list?**
-So that every double resolves on exactly one observable difference and the director can say which one. "Sword arm beats leg" is easier to see and to explain than weighing a head thrust against a leg cut in the abstract. Work down the layers and stop at the first difference.
-
-**What is the difference between a double and an afterblow here?**
-Timing of the *start* of the second action. If your action was already committed and travelling when the opponent's hit landed, it is a double and priority decides it. If you started after being hit, it is an afterblow: priority is not consulted, and your only possible result is deducting 1 point from the hit you took.
-
-**Can I afterblow with a counterattack?**
-No, by definition. A counterattack is launched into the opponent's attack, so if it lands it is a double and priority decides it. If your counterattack does not land (it missed, fell short, or was parried) while the opponent's hit did land, you will almost certainly have to re-chamber before you can strike again, and that makes the follow-up too late. The afterblow is primarily for a fencer who attempted to defend themselves to punish risky aggression.
-
-**Why does the afterblow deduct rather than cancel?**
-A thrust with an afterblow still nets 1 point. A cut with an afterblow nets 0. This keeps the initial hit worth something, keeps thrusts strictly better than cuts, and means the afterblow is a consolation rather than a strategy.
-
-**Doesn't right of way encourage people to attack suicidally?**
-We are playing a game in which there is no option of retreat; at some point someone has to attack. It is the defender's responsibility to attempt to prevent themselves from getting hit. If they instead choose to throw their own attack and the result is a double, the defender will not be rewarded. Target priority (leg and off-arm hits lose) keeps the riskiest attacks from being rewarded.
-
-**If attack beats counterattack, doesn't that remove counterattacks?**
-No. Counterattacks are still viable, both with and without opposition. You just need to not get hit while you do them. Counterattacks to a higher target tier also *beat* attacks to a lower tier, because Target is evaluated before Tactic.
+- The right to request a change in judging staff before the match starts due to perceived conflict of interest (may be denied depending on staffing).

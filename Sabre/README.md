@@ -11,6 +11,18 @@
 
 ## Documents
 
-- [Tournament Structure](Tournament_Structure.md) - fencing area, match format, court staff, RMDP pools and bracket, conflict of interest.
+- [Tournament Structure](../Tournament_Structure.md) (shared by all weapons) - fencing area, match format, court staff, RMDP pools and bracket.
+- [Teams Rules](../Teams_Rules.md) (shared by all weapons) - team composition, fencing order, relay format, team seeding.
 - [Gear Requirements](Gear_Requirements.md) - protective gear, weapon specifications, tip regulations.
-- [Tournament Rules](Tournament_Rules.md) - scoring, priority, afterblows, penalties, fencers' rights, director style guide.
+- [Tournament Rules](Tournament_Rules.md) - scoring, priority, afterblows, penalties, fencers' rights.
+
+## Supplementary Documentation
+
+*Reference material for directors and organizers, shared by all weapons.*
+
+- [Tactical Definitions](../Tactical_Definitions.md) - attack, counterattack, riposte, renewal, and chambering, for the Tactic layer of priority.
+- [Priority Examples](../Priority_Examples.md) - worked double-hit examples for each weapon.
+- [Director Style Guide](../Director_Style_Guide.md) - running matches and announcing calls.
+- [Priority FAQ](../Priority_FAQ.md) - reasoning behind priority, target tiers, and afterblows.
+- [Conflict of Interest](../Conflict_of_Interest.md) - mitigated conflicts and participant recourse.
+- [Tournament Structure FAQ](../Tournament_Structure_FAQ.md) - reasoning behind the tournament format.

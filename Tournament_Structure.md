@@ -1,6 +1,6 @@
-# Vermont HEMA Open Sabre Ruleset: Tournament Structure
+# Vermont HEMA Open: Tournament Structure
 
-*Part of the [Vermont HEMA Open Sabre Ruleset](README.md). See also [Gear Requirements](Gear_Requirements.md) and [Tournament Rules](Tournament_Rules.md).*
+*Shared by every weapon event of the [Vermont HEMA Open](README.md). Scoring, point targets, and penalties are set by each weapon's Tournament Rules: [Longsword](Longsword/Tournament_Rules.md), [Rapier](Rapier/Tournament_Rules.md), [Sabre](Sabre/Tournament_Rules.md).*
 
 ---
 
@@ -13,10 +13,10 @@
 
 ## 1.2: Matches
 
-- Matches are first to 8 points in pools, first to 12 in eliminations.
+- Point targets (the score needed to win a match) are set per weapon in §1.2 of that weapon's Tournament Rules.
 - Time limit is 2 minutes for pool matches and 3 minutes for elimination matches, paused during stoppages.
 - If time runs out during an exchange, the fencers shall be allowed to finish the exchange with no stoppage.
-- If the match is tied at the end of regulation time, fencers will fence an unlimited-time tiebreaker in which the first fencer to score any points wins. (A hit reduced to 0 by an afterblow does not end the tiebreaker; see [Tournament Rules §1.3](Tournament_Rules.md#13-double-hits-vs-afterblows).)
+- If the match is tied at the end of regulation time, fencers will fence an unlimited-time tiebreaker in which the first fencer to score any points wins. (A hit reduced to 0 by an afterblow does not end the tiebreaker; see §1.3 of the weapon's Tournament Rules.)
 
 ## 1.3: Court Staff
 
@@ -64,7 +64,6 @@ Within each pool, fencers are ranked by:
 ***Bracket***
 
 - Standard double elimination bracket seeded as above.
-- Elimination matches are first to 12 points.
 - Pools and brackets will be organized using tournament software.
 
 ***Example (21 fencers)***
@@ -76,26 +75,3 @@ Within each pool, fencers are ranked by:
 | Pool 3 | 15-21 | 15-21 |
 
 If seed 5 wins Pool 1, they become bracket seed 1. If seed 1 finishes last in Pool 1, they become bracket seed 7, still ahead of everyone from Pool 2.
-
----
-
-# Appendix A: Conflict of Interest
-
-We strive to make the tournament as fair as possible. Conflict of interest occurs when a situation arises in which there is potential for bias.
-
-***Mitigated conflicts of interest***
-
-- A coach/instructor will not direct or judge athletes/students from their club, and vice versa.
-- Judges of final matches (winners' final, losers' final, grand final) will not be from any club that the participants are from.
-- The tournament organizer will not participate in the tournament.
-
-***Participant recourse***
-
-If a fencer perceives a conflict of interest in their match, they may request a staff change. Tournament staff will attempt to comply, but it may not be guaranteed depending on staff limitations.
-
----
-
-# Appendix B: Tournament Structure FAQ
-
-**Why RMDP pools?**
-One of our goals is to provide the highest number of competitive matches possible, and by doing RMDP, we ensure that fencers are grouped roughly accoring to their skill in the pools. This is in contrast to the standard Snake Seeded pool structure that puts a diverse spread of the overall skill level of a tournament in each pool.
