@@ -7,12 +7,12 @@
 - Reward the point with the Rapier: thrusts are worth double cuts, cuts to the body do not score, and doubles resolve on observable differences.
 - Resolve doubles with a layered, objective priority stack (Target > Action > Tactic) so that every call cites something observable: hit the primary targets (sword arm, head, torso) first, and with the point before the edge.
 - Keep the afterblow meaningful but strictly bounded: it must begin *after* the initial hit lands, and it deducts rather than cancels.
-- Have competitively meaningful fencing throughout. Pools are seeded linearly by HEMA Ratings so the strongest fencers meet in pools, and each pool fills its own block of bracket seeds and a double elimination bracket with no cuts.
+- Have competitively meaningful fencing throughout. The last pool round is seeded linearly (RMDP) so fencers of similar strength meet in pools, and each pool fills its own block of seeds in a single elimination bracket with no cuts.
 
 ## Documents
 
-- [Tournament Structure](../Tournament_Structure.md) (shared by all weapons) - fencing area, match format, court staff, RMDP pools and bracket.
-- [Teams Rules](../Teams_Rules.md) (shared by all weapons) - team composition, fencing order, relay format, team seeding.
+- [Tournament Structure](../Tournament_Structure.md) (shared by all weapons) - fencing area, match format, court staff, event formats, pools, and brackets.
+- [Teams Rules](../Teams/Teams_Rules.md) (shared by all weapons) - team composition, fencing order, relay format, team seeding.
 - [Gear Requirements](Gear_Requirements.md) - protective gear, weapon specifications, tip regulations.
 - [Tournament Rules](Tournament_Rules.md) - scoring, priority, afterblows, penalties, fencers' rights.
 
@@ -20,9 +20,9 @@
 
 *Reference material for directors and organizers, shared by all weapons.*
 
-- [Tactical Definitions](../Tactical_Definitions.md) - attack, counterattack, riposte, renewal, and chambering, for the Tactic layer of priority.
-- [Priority Examples](../Priority_Examples.md) - worked double-hit examples for each weapon.
-- [Director Style Guide](../Director_Style_Guide.md) - running matches and announcing calls.
-- [Priority FAQ](../Priority_FAQ.md) - reasoning behind priority, target tiers, and afterblows.
-- [Conflict of Interest](../Conflict_of_Interest.md) - mitigated conflicts and participant recourse.
-- [Tournament Structure FAQ](../Tournament_Structure_FAQ.md) - reasoning behind the tournament format.
+- [Tactical Definitions](../Appendix/Tactical_Definitions.md) - attack, counterattack, riposte, renewal, and chambering, for the Tactic layer of priority.
+- [Priority Examples](../Appendix/Priority_Examples.md) - worked double-hit examples for each weapon.
+- [Director Style Guide](../Appendix/Director_Style_Guide.md) - running matches and announcing calls.
+- [Priority FAQ](../Appendix/Priority_FAQ.md) - reasoning behind priority, target tiers, and afterblows.
+- [Conflict of Interest](../Appendix/Conflict_of_Interest.md) - mitigated conflicts and participant recourse.
+- [Tournament Structure FAQ](../Appendix/Tournament_Structure_FAQ.md) - reasoning behind the tournament format.

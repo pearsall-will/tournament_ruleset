@@ -1,6 +1,6 @@
 # Vermont HEMA Open: Tournament Structure FAQ
 
-*Shared by every weapon event, individual and teams. Supplements the [Tournament Structure](Tournament_Structure.md).*
+*Shared by every weapon event, individual and teams. Supplements the [Tournament Structure](../Tournament_Structure.md).*
 
 ---
 

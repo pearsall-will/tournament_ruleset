@@ -1,6 +1,6 @@
 # Vermont HEMA Open: Detailed Tactical Definitions for Priority Convention
 
-*Supplementary documentation, shared by every weapon. Section references (§) are to each weapon's Tournament Rules: [Longsword](Longsword/Tournament_Rules.md), [Rapier](Rapier/Tournament_Rules.md), [Sabre](Sabre/Tournament_Rules.md).*
+*Supplementary documentation, shared by every weapon. Section references (§) are to each weapon's Tournament Rules: [Longsword](../Longsword/Tournament_Rules.md), [Rapier](../Rapier/Tournament_Rules.md), [Sabre](../Sabre/Tournament_Rules.md).*
 
 ---
 

@@ -1,6 +1,6 @@
 # Vermont HEMA Open: Teams Rules
 
-*Shared by the teams event of every weapon. Each teams event is fenced in a single weapon, and every exchange follows that weapon's individual Tournament Rules and Gear Requirements except where this document says otherwise: [Longsword](Longsword/Tournament_Rules.md), [Rapier](Rapier/Tournament_Rules.md), [Sabre](Sabre/Tournament_Rules.md). Fencing area and court staff follow the [Tournament Structure](Tournament_Structure.md).*
+*Shared by the teams event of every weapon. Each teams event is fenced in a single weapon, and every exchange follows that weapon's individual Tournament Rules and Gear Requirements except where this document says otherwise: [Longsword](../Longsword/Tournament_Rules.md), [Rapier](../Rapier/Tournament_Rules.md), [Sabre](../Sabre/Tournament_Rules.md). Fencing area and court staff follow the [Tournament Structure](../Tournament_Structure.md).*
 
 ---
 
@@ -65,4 +65,4 @@ A team switches fencers when the **opposing** team's score reaches a switch scor
 
 - There are no pools. Teams go straight to an elimination bracket.
 - Teams are seeded by cumulative rating: the sum of the three fencers' HEMA Ratings in the event's weapon. The highest total is seed 1. Teams with unrated fencers are seeded at the organizer's discretion.
-- The bracket format depends on the number of teams entered and will be announced before the event.
+- The bracket is single or double elimination, chosen by the number of teams entered and announced before the event. See [Tournament Structure](../Tournament_Structure.md) Section 2.6 for how each format runs.

@@ -39,7 +39,7 @@ Each exchange resolves to one of the following:
 
 Matches are **first to 8 points in pools** and **first to 12 points in eliminations**. See [Tournament Structure §1.2](../Tournament_Structure.md#12-matches) for time limits and tiebreakers.
 
-Team relay matches are **first to 15 points**. Each team switches fencers when the opposing team reaches **5** and **10**. See [Teams Rules](../Teams_Rules.md).
+Team relay matches are **first to 15 points**. Each team switches fencers when the opposing team reaches **5** and **10**. See [Teams Rules](../Teams/Teams_Rules.md).
 
 ## 1.3: Double Hits vs. Afterblows
 

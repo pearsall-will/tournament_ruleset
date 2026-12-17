@@ -1,6 +1,6 @@
 # Vermont HEMA Open: Priority and Afterblow FAQ
 
-*Supplementary documentation, shared by every weapon. Section references (§) are to each weapon's Tournament Rules: [Longsword](Longsword/Tournament_Rules.md), [Rapier](Rapier/Tournament_Rules.md), [Sabre](Sabre/Tournament_Rules.md).*
+*Supplementary documentation, shared by every weapon. Section references (§) are to each weapon's Tournament Rules: [Longsword](../Longsword/Tournament_Rules.md), [Rapier](../Rapier/Tournament_Rules.md), [Sabre](../Sabre/Tournament_Rules.md).*
 
 ---
 
@@ -39,4 +39,4 @@ One-handed cuts are the easiest action to throw into a double or as a desperatio
 ## Rapier and Sabre
 
 **Why are target tiers fixed body zones instead of over and under the arms, as in longsword?**
-Because with only one hand on the weapon, whether a hit went over or under the arms is much harder to observe. In [longsword](Longsword/Tournament_Rules.md#16-target-areas-and-target-tiers), both hands on the grip keep the arms together as a single line to judge a hit against; a one-handed fencer's sword arm and off arm are held apart, so there is no such line. Fixed body zones keep the call observable: the director only needs to see where the hit landed, not the blade's path or where the opponent's arms were at that moment. The head, torso, and sword arm are the primary targets. A hit to the off arm does not win a double against one of them, and a hit to the leg loses to everything else.
+Because with only one hand on the weapon, whether a hit went over or under the arms is much harder to observe. In [longsword](../Longsword/Tournament_Rules.md#16-target-areas-and-target-tiers), both hands on the grip keep the arms together as a single line to judge a hit against; a one-handed fencer's sword arm and off arm are held apart, so there is no such line. Fixed body zones keep the call observable: the director only needs to see where the hit landed, not the blade's path or where the opponent's arms were at that moment. The head, torso, and sword arm are the primary targets. A hit to the off arm does not win a double against one of them, and a hit to the leg loses to everything else.
